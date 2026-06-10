@@ -143,9 +143,7 @@ const animals = [
     ],
     imageUrl: null,
     location: { lat: -26.1738, lng: 28.0108 }
-  }
-];
-
+  },
   {
     id: 'rhino-01',
     name: 'White Rhinoceros',

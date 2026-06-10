@@ -8,6 +8,9 @@
     "build": "npm install --prefix client && npm run build --prefix client && npm install --prefix server",
     "start": "node server/src/index.js"
   },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "devDependencies": {
     "concurrently": "^8.2.2"
   }
